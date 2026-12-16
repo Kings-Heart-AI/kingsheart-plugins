@@ -1,0 +1,9 @@
+{
+  "name": "kingsheart",
+  "version": "0.1.0",
+  "description": "Kingsheart in Claude Code: read what Kingsheart knows about your system, and change rules, glossary terms and goals as you.",
+  "author": {
+    "name": "Kingsheart"
+  },
+  "homepage": "https://app.kingsheart.ai"
+}

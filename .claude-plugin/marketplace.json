@@ -1,0 +1,16 @@
+{
+  "name": "kingsheart",
+  "description": "Kingsheart's plugins for Claude Code.",
+  "owner": {
+    "name": "Kingsheart"
+  },
+  "plugins": [
+    {
+      "name": "kingsheart",
+      "source": "./plugins/kingsheart",
+      "description": "Kingsheart in Claude Code: read what Kingsheart knows about your system, and change rules, glossary terms and goals as you.",
+      "category": "development",
+      "homepage": "https://app.kingsheart.ai"
+    }
+  ]
+}
