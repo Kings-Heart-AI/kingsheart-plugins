@@ -1,0 +1,20 @@
+{
+  "name": "kingsheart",
+  "interface": {
+    "displayName": "Kingsheart"
+  },
+  "plugins": [
+    {
+      "name": "kingsheart",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kingsheart"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

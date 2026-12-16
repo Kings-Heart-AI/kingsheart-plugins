@@ -1,0 +1,23 @@
+{
+  "name": "kingsheart",
+  "version": "0.1.0",
+  "description": "Kingsheart in Codex: read what Kingsheart knows about your system, and change rules, glossary terms and goals as you.",
+  "author": {
+    "name": "Kingsheart",
+    "url": "https://app.kingsheart.ai"
+  },
+  "homepage": "https://app.kingsheart.ai",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kingsheart",
+    "shortDescription": "Read and change what Kingsheart knows about your system",
+    "developerName": "Kingsheart",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://app.kingsheart.ai",
+    "defaultPrompt": [
+      "List my Kingsheart projects",
+      "What rules does Kingsheart know for this project?"
+    ]
+  }
+}

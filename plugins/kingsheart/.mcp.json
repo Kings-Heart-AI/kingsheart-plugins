@@ -1,6 +1,8 @@
 {
-  "kingsheart": {
-    "type": "http",
-    "url": "https://api.app.kingsheart.ai/mcp"
+  "mcpServers": {
+    "kingsheart": {
+      "type": "http",
+      "url": "https://api.app.kingsheart.ai/mcp"
+    }
   }
 }
